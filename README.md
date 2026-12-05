@@ -4,8 +4,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ABA25&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;M.Sc+Data+Science+%7C+London%2C+UK;LLM+%7C+MLOps+%7C+Cloud-Native+Web+Apps;Building+production+ML+systems+%F0%9F%9A%80">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ABA25&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;M.Sc+Data+Science+%7C+London%2C+UK;LLM+%7C+MLOps+%7C+Cloud-Native+Web+Apps;Building+production+ML+systems+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ABA25&center=true&vCenter=true&width=600&lines=ML%2FAI+Engineer;M.Sc+Data+Science+%7C+London%2C+UK;LLM+%7C+MLOps+%7C+Cloud-Native+Web+Apps;Building+production+ML+systems+%F0%9F%9A%80">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ABA25&center=true&vCenter=true&width=600&lines=ML%2FAI+Engineer;M.Sc+Data+Science+%7C+London%2C+UK;LLM+%7C+MLOps+%7C+Cloud-Native+Web+Apps;Building+production+ML+systems+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -29,7 +29,7 @@
 ## 🧠 About Me
 
 - 🎓 **M.Sc Data Science** — University of Westminster | **B.Sc Computer Science** — University of Greenwich
-- 💼 **AI Software Engineer @ F2A Partners** — building LLM-powered products and cloud-native apps
+- 💼 **Software Engineer (AI/ML) @ F2A Partner** — building LLM-powered products and cloud-native apps
 - 🤖 Built a **Network Intrusion Detection System** achieving **94% accuracy** on 5 zero-day attack classes, outperforming XGBoost by 11pp
 - 🚀 Designed and deployed an **end-to-end AI hiring pipeline** (GPT API + Django) cutting manual review time by 60%
 - ☁️ Architected and shipped **AWS-hosted Next.js apps**, improved page load by 20%, cut release cycles by 70% with CI/CD
